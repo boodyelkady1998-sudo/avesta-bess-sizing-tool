@@ -1,0 +1,17 @@
+Subject: Revised Offers – Items Requiring Review Before Translation
+
+Dear Team,
+
+Please find attached the revised Technical and Commercial Offers. The red highlights identify the following corrections and items requiring confirmation:
+
+- Correct contract price: EGP 8,055,878, including correction of the amount in words.
+- Generator supply and civil platform are excluded, while installation, integration, testing and commissioning remain within our scope.
+- Battery banks are under Item 4, while Item 7 covers the racks and platforms.
+- Final PV orientation/azimuth must be confirmed through the site survey and detailed rooftop design.
+- Diesel-price escalation assumption: EGP 2.35/L in 2017 to EGP 20.50/L in 2026, with the related indicative 10-year saving.
+- The Client retains ownership of the BESS data, while Avesta Egypt may use it internally for research and development under the stated conditions.
+
+Kindly review and confirm all highlighted items before proceeding with the Arabic translation.
+
+Best regards,
+Mohamed
